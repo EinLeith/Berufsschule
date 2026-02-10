@@ -1,0 +1,17 @@
+Programm starten
+
+Menü anzeigen:
+1 = Kundendaten anzeigen
+2 = Kunde löschen
+
+Eingabe lesen
+
+Wenn Auswahl = 1:
+    Kunden-ID eingeben
+    zeigeKundendaten(kundenID)
+
+Wenn Auswahl = 2:
+    Kunden-ID eingeben
+    loescheKunde(kundenID)
+
+Programm beenden
