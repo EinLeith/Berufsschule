@@ -1,0 +1,14 @@
+Funktion loescheKunde(kundenID):
+
+    Datenbankverbindung öffnen
+
+    SQL = DELETE FROM kunden WHERE kunden_id = ?
+
+    Anfrage ausführen
+
+    Wenn Zeilen gelöscht:
+        "Kunde gelöscht" ausgeben
+    Sonst:
+        "Kunde nicht gefunden" ausgeben
+
+    Verbindung schließen
