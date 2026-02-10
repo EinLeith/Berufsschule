@@ -1,0 +1,14 @@
+Funktion zeigeKundendaten(kundenID):
+
+    Datenbankverbindung öffnen
+
+    SQL = SELECT * FROM kunden WHERE kunden_id = ?
+
+    Anfrage ausführen
+
+    Wenn Kunde gefunden:
+        Daten anzeigen
+    Sonst:
+        "Kunde nicht gefunden" ausgeben
+
+    Verbindung schließen
